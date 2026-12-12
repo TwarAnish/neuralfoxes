@@ -134,9 +134,9 @@ Within a block: +0 symmetric/light, +1 symmetric/dark, +2 asymmetric/light, +3 a
 
 | | |
 |---|---|
-| Trials | 507 found, 506 epoched, 438 kept after Autoreject (86.6 %) |
+| Trials | 507 found, 506 epoched, 493 kept after Autoreject (97.4 %) |
 | Bad channels | FC3, POz (high-frequency noise), O1 (spectrum), Iz (RANSAC) → interpolated (6.2 %) |
-| ICA | 10/30 components removed: 2 eye blink, 5 muscle, 1 channel noise, 2 line noise |
+| ICA | 9/30 components removed: 2 eye (blink, horizontal movement), 5 muscle, 1 channel noise, 1 line noise (single electrode, last block). IC16 kept after manual check (mixed brain/line noise) |
 
 | Block | SPN (µV) |
 |---|---|

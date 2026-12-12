@@ -62,7 +62,7 @@ ICA_N_COMPONENTS = 30
 ICLABEL_KEEP = ["brain", "other"]     # course rule (WBS 04): remove if top label is NOT brain/other ...
 ICLABEL_THRESHOLD = 0.80              # ... AND its probability is > 80 %
 ICA_MANUAL = {           # after LOOKING at the components (figures/05_*), override ICLabel here
-    "001": {"exclude": [], "keep": []},   # e.g. "keep": [0] if IC0 looks like brain to you
+    "001": {"exclude": [], "keep": [16]},   # IC16: mixed brain/line-noise, kept (WBS 05: when in doubt, keep it)
 }
 
 # Step 06 - epochs + bad-epoch removal
