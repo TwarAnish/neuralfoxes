@@ -1,0 +1,14 @@
+# NeuralFoxes EEG pipeline — tested with Python 3.11-3.13
+mne
+mne-bids
+openneuro-py
+pyprep
+mne-icalabel
+onnxruntime        # backend that ICLabel needs
+python-picard      # ICA algorithm
+autoreject
+scikit-learn
+numpy
+scipy
+pandas
+matplotlib
