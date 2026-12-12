@@ -132,7 +132,7 @@ Within a block: +0 symmetric/light, +1 symmetric/dark, +2 asymmetric/light, +3 a
 
 ## 9. First results: sub-001 (Milestone 3)
 
-| | |
+| Item | sub-001 |
 |---|---|
 | Trials | 507 found, 506 epoched, 493 kept after Autoreject (97.4 %) |
 | Bad channels | FC3, POz (high-frequency noise), O1 (spectrum), Iz (RANSAC) → interpolated (6.2 %) |
@@ -140,16 +140,17 @@ Within a block: +0 symmetric/light, +1 symmetric/dark, +2 asymmetric/light, +3 a
 
 | Block | SPN (µV) |
 |---|---|
-| Regularity · frontoparallel | −3.26 |
-| Regularity · perspective | −1.74 |
-| Luminance · frontoparallel | −2.51 |
-| Luminance · perspective | −1.27 |
+| Regularity · frontoparallel | −4.26 |
+| Regularity · perspective | −2.35 |
+| Luminance · frontoparallel | −2.22 |
+| Luminance · perspective | −1.20 |
 
-Perspective cost (frontoparallel − perspective SPN): Regularity −1.53 µV, Luminance −1.24 µV
-(negative = the SPN is weaker at an angle). One subject only, ~55 trials per condition: no conclusions yet.
+Perspective cost (frontoparallel − perspective SPN): Regularity −1.91 µV, Luminance −1.01 µV
+(negative = the SPN is weaker at an angle). One subject only, ~60 trials per condition: no conclusions yet.
 The paired t-tests and the 0.35 µV equivalence test need all subjects (next milestone).
 
-To do before trusting these numbers: check the removed ICA components by eye (section 7).
+Note: keeping IC16 changed the SPN values by up to 1 µV and the trials kept from 86.6 % to 97.4 %.
+Small preprocessing decisions matter ("garden of forking paths", WBS 06).
 
 ## 10. Reproducibility
 
